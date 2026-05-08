@@ -1,0 +1,180 @@
+﻿body
+{
+	margin: 0px;
+	font: 64% Arial, Helvetica, sans-serif;
+}
+/* Text */
+.ErrorMsg
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #CC0000;
+	text-decoration: none;
+}
+.adminHeadText
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	background-color: #FFFFFF; /*#CAECF6;*/
+	color: #008EB0; /*#ED2474;*/
+	vertical-align: middle;
+	height: 30px;
+}
+.text
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #333333;
+	text-decoration: none;
+	text-align: justify;
+}
+.textAdmin
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #333333;
+	text-decoration: none;
+}
+.txtError
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #C60000;
+}
+
+
+.mainhead
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #333333;
+	text-decoration: none;
+	background-color: #53C7EC;
+}
+/*TableBorder*/
+.Tableborder
+{
+	border: 2px solid #01B3D7; /*#1172B4 #9a0176*/
+	text-align: left;
+	vertical-align: top;
+}
+
+.FormBorder
+{
+	border: #01B3D7 2px solid; /*#1172B4 #9a0176 #ED2474 */
+	text-align: left;
+	vertical-align: top;
+	padding: 8px;
+}
+
+.textHeading
+{
+	font-family: Verdana;
+	font-size: 18px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #0197B8;
+	text-decoration: none;
+	height: 30px;
+	background-color: #ffffff;
+	background-image: url(   'AdminImage/v-line1.jpg' );
+	background-repeat: repeat-x;
+	border-bottom: 2px solid #ED2474;
+	text-align: left;
+	padding-left: 5px;
+	border-bottom-color: #0197B8;
+}
+/*.textHeading : by Sudarshan
+{
+	font-family: Verdana;
+	font-size: 18px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color:  #FFFFFF;
+	text-decoration: none;
+	height: 30px;
+	background-color: #01B3D7;
+	border-bottom: 2px solid #ED2474;
+	text-align: left;
+	padding-left :5px;
+}*/ 
+
+.txtbox_blue
+{
+	border: solid 1px #01B3D7;
+	color: #5C5C5C;
+	font-size:12px;
+	font-family :Verdana;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+}
+.waterMarkText
+{
+	border: solid 1px #01B3D7;
+	color: #8D8D8D;
+	font-size: 12px;
+	font-family: Verdana;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+}
+.btn
+{
+	background-position: #005480;
+	background: #005480; /* Old browsers */
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #FFFFFF;
+	height: 26px;
+	cursor: pointer;
+	border-style: none;
+	text-shadow: 1px 1px 1px #414040;
+	text-decoration: none;
+	border-radius: 3px; /*behavior: url(PIE-1.0beta5/PIE.htc);*/
+}
+.btn1
+{
+	width: 60px;
+	padding: 3px;
+	height: auto;
+	text-decoration: none;
+	text-align: center;
+}
+.btn:hover
+{
+	background: #276B94;
+}

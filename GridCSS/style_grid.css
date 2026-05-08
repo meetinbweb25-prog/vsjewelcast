@@ -1,0 +1,131 @@
+﻿/* * {
+    padding: 0; 
+    	margin-left: 0px;
+	margin-right: 0;
+	margin-bottom: 0;
+	text-align: left;
+}
+body {
+	font: 11px Tahoma;
+	background-color: #F7F7E9;
+}
+h1 {
+    font: bold 32px Times;
+	color: #666;
+	text-align: left;
+	padding: 20px 0;    
+}
+#container {
+    width: 700px;
+    margin: 10px auto;
+}
+*/
+.mGrid
+{
+	width: 100%;
+	background-color: #fff;
+	margin: 5px 0 10px 0;
+	border: solid 1px #525252;
+	border-collapse: collapse;
+}
+.mGrid td
+{
+	padding: 2px;
+	border: solid 1px #c1c1c1;
+	color: #717171;
+	font-size: 12px;
+}
+.mGrid th
+{
+	padding: 4px 2px;
+	color: #fff; /*background: #06BFE0 url(grd_head.png) repeat-x top;*/
+	background-color: #005480;
+	border-left: solid 1px #005480;
+	font-size: 12px;
+	text-align: center;
+	border-left-color: #CCCCCC;
+}
+.mGrid .alt
+{
+	background: #fcfcfc url(grd_alt.png) repeat-x top;
+}
+.mGrid .alt:hover
+{
+	background-position: none;
+	background: none;
+	background-color:#d3fc8a;
+	cursor :pointer ;
+}
+.mGrid tr:hover
+{
+	background-color: #d3fc8a;
+	cursor: pointer;
+}
+.mGrid .pgr
+{
+	/*background: #424242 url(grd_pgr.png) repeat-x top;*/
+	background-color: #05779B;
+}
+.mGrid .pgr tr:hover
+{
+	/*background: #424242 url(grd_pgr.png) repeat-x top;*/
+	background-color: #05779B;
+}
+.mGrid .pgr table
+{
+	margin: 5px 0;
+}
+.mGrid .pgr td
+{
+	border-width: 0;
+	padding: 0 6px;
+	border-left: solid 1px #666;
+	font-weight: bold;
+	color: #fff;
+	line-height: 12px;
+}
+.mGrid .pgr td:hover
+{
+	background-color: #05779B;
+}
+.mGrid .pgr a
+{
+	color: #ccc;
+	text-decoration: none;
+}
+.mGrid .pgr a:hover
+{
+	color: #fff;
+	text-decoration: none;
+}
+.hdrCss
+{
+	color: #E4E4E4;
+	font-size: 14px;
+}
+.linkCss
+{
+	color: #555555;
+	font-size: 13px;
+	font-weight: bold;
+	font-family: Arial;
+	text-decoration: none;
+}
+.linkCss:hover
+{
+	color: #006BA6;
+	text-decoration: none;
+}
+
+.gridtext
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #333333;
+	text-decoration: none;
+}
